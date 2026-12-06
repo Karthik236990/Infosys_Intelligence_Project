@@ -1,7 +1,7 @@
 # Submission: Infosys Company Intelligence Platform
 
-1. **Live website URL:** _add after deployment_
-2. **GitHub repository:** _add after upload_
+1. **Live website URL:** https://github.com/Karthik236990/Infosys_Intelligence_Project
+2. **GitHub repository:** https://github.com/Karthik236990/Infosys_Intelligence_Project/tree/main
 3. **Dataset:** `data/` (CSV, `infosys.json`, `infosys.db`)
 6. **Screenshots:** `screenshots/`
 
@@ -26,4 +26,4 @@ Claude (research, extraction from unstructured pages, categorisation design, sum
 | Verified LinkedIn URLs unavailable | Offered a clearly labelled LinkedIn search link; did not guess URLs |
 
 ## Data gaps
-See `data/data_gaps.csv`.
+**Status, stated plainly:** the scraping and build pipeline was executed locally on Windows. `scrape.py` successfully fetched 13 of 22 sources (`f20`, `q2`, `fy26`, `res`, `hc`, `vc`, `anth`, `oai`, `q4ex`, `q1`, `share`, `bg_parekh`, `bg_cto`), while 8 URLs returned `HTTPError` (bot/rate-limit protection) and 1 (`bg_jurgens`) was skipped per `robots.txt`. `collect_structured.py` extracted 6 structured fields from the Wikidata API (`profile_links` failed due to corporate page blocking). `build_dataset.py` combined these outputs with the curated dataset to generate all 11 tables (`overview`, `leadership`, `locations`, `entities`, `financials`, `sources`, `services`, `industries`, `social_links`, `shareholding_sep2026`, and `data_gaps` [7]).
