@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infosys Company Intelligence</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><b>Infosys</b> Intelligence</div><nav>
+<a href="#overview">Overview</a><a href="#business">Business</a><a href="#leadership">Leadership</a><a href="#locations">Locations</a><a href="#network">Network</a><a href="#analytics">Analytics</a><a href="#method">Data &amp; Method</a></nav></header>
+<main>
+<section id="overview" class="hero"><h1>Infosys company intelligence</h1><p id="summary"></p><div id="kpis" class="grid kpis"></div><div id="social" class="chips"></div>
+<div class="card"><h3>Company profile</h3><div class="scroll"><table id="profile"></table></div></div></section>
+<section id="business"><h2>Business, services and industries</h2><div id="services" class="grid"></div><div class="card"><h3>Industries served</h3><div id="industries" class="chips"></div></div></section>
+<section id="leadership"><h2>Leadership and executives</h2><div class="controls"><input id="q" type="search" placeholder="Search name or designation" aria-label="Search people"><select id="group" aria-label="Filter by group"></select><select id="level" aria-label="Filter by seniority"></select><span id="count"></span></div><div id="people" class="grid"></div></section>
+<section id="locations"><h2>Locations</h2><div class="controls"><select id="region" aria-label="Filter by region"></select><span id="loccount"></span></div><div class="card"><svg id="map" viewBox="0 0 720 360" role="img" aria-label="Office locations plotted by latitude and longitude"></svg><p class="note">Dots plotted by latitude and longitude (grid every 30 degrees). Hover or tap a dot for the city.</p><p id="picked"></p></div><div id="countries" class="chips"></div></section>
+<section id="network"><h2>Company network</h2><div class="controls" id="rel"></div><div class="card scroll"><svg id="graph" viewBox="0 0 900 620" role="img" aria-label="Relationship network"></svg></div><div class="card" id="detail">Select a node to see how it is connected to Infosys.</div></section>
+<section id="analytics"><h2>Analytics</h2><div id="charts" class="grid two"></div></section>
+<section id="method"><h2>Data and method</h2><div class="card"><p>Records were collected through web research of public sources, then cleaned, de-duplicated and validated by a Python pipeline. Summaries are AI-written from those sources. Each record's verification status is stored in the dataset.</p><p><button id="dl">Download dataset (JSON)</button></p></div><div class="card"><h3>Known gaps</h3><ul id="gaps"></ul></div><div class="card"><h3>Sources</h3><ol id="sources"></ol></div></section>
+</main><footer>Student assessment project. Not affiliated with Infosys. Data collected <span id="date"></span>.</footer>
+<div id="modal" hidden><div class="card" role="dialog" aria-modal="true"><button id="close">Close</button><div id="mbody"></div></div></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

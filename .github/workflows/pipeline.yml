@@ -1,0 +1,30 @@
+name: collect-and-deploy
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python tests/test_extractors.py
+      - run: python scraper/scrape.py
+      - run: python scraper/collect_structured.py
+      - run: python pipeline/build_dataset.py
+      - uses: actions/upload-artifact@v4
+        with: {name: collected-data, path: data}
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: website}
+      - uses: actions/deploy-pages@v4
+        id: deploy

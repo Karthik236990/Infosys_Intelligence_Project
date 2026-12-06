@@ -1,0 +1,22 @@
+﻿name,relationship,country,focus,year,value,source,source_url,verification
+Infosys BPM,Subsidiary,India,Business process management,,,ceo,https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html,"from cited source, not auto-checked"
+EdgeVerve Systems,Subsidiary,India,"Software platforms, including Finacle",,,ceo,https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html,"from cited source, not auto-checked"
+Infosys Consulting,Subsidiary,Switzerland,Management consulting,,,ceo,https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html,"from cited source, not auto-checked"
+Infosys Public Services,Subsidiary,United States,"Public sector services, North America",,,ceo,https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html,"from cited source, not auto-checked"
+Infosys McCamish Systems,Subsidiary,United States,Listed under Infosys BPM,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+Panaya,Subsidiary,United States,Software platform,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+Stater N.V.,Subsidiary,Netherlands,Part of the Infosys group,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+WongDoody,Subsidiary,United States,Experience and design business,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+BASE life science,Subsidiary,Denmark,Life sciences consulting,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+Fluido,Subsidiary,Finland,Part of the Infosys group,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+GuideVision,Subsidiary,Czech Republic,Part of the Infosys group,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+in-tech,Subsidiary,Germany,Automotive engineering,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+InSemi Technology Services,Subsidiary,India,Part of the Infosys group,,,loc,https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf,"from cited source, not auto-checked"
+MRE Consulting,Acquisition,United States,Energy trading and risk management consulting,2025,INR 813 crore total for MRE and The Missing Link,fy26,https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w10.htm,matched in scraped text
+The Missing Link,Acquisition,Australia,Cybersecurity services,2025,INR 813 crore total for MRE and The Missing Link,fy26,https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w10.htm,matched in scraped text
+Stratus Global,Acquisition,United States,Technology for property and casualty insurers,2026,INR 701 crore (provisional),q2,https://www.sec.gov/Archives/edgar/data/1067491/000106749126000044/exv99w08.htm,matched in scraped text
+Optimum Healthcare IT,Acquisition,United States,Healthcare digital transformation,2026,USD 365 million including earn-outs,q1,https://www.sec.gov/Archives/edgar/data/0001067491/000106749126000034/exv99w03.htm,matched in scraped text
+Anthropic,Partner,United States,Claude models and Claude Code with Infosys Topaz,2026,,anth,https://anthropic.com/news/anthropic-infosys,matched in scraped text
+OpenAI,Partner,United States,Codex with Infosys Topaz Fabric,2026,,oai,https://www.aap.com.au/aapreleases/cision20260422ae40827/,matched in scraped text
+Cognition,Partner,United States,Agentic AI engineering (Devin),2026,,q4ex,https://www.sec.gov/Archives/edgar/data/0001067491/000106749126000014/exv99w02.htm,matched in scraped text
+Versent Group,Announced acquisition,Australia,Digital transformation; 75% stake agreed in Aug 2025,2025,Up to AUD 233 million,fy26,https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w10.htm,matched in scraped text

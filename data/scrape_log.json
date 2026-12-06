@@ -1,0 +1,169 @@
+[
+  {
+    "source": "ceo",
+    "title": "Infosys press release: CEO Designate (23 Jul 2026)",
+    "url": "https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html",
+    "time": "2026-12-06T01:54:29+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "lead",
+    "title": "Integrated Annual Report 2025-26: leadership team",
+    "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/the-infosys-leadership-team.pdf",
+    "time": "2026-12-06T01:54:31+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "loc",
+    "title": "Infosys Global Locations 2025-26",
+    "url": "https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf",
+    "time": "2026-12-06T01:54:34+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "f20",
+    "title": "Form 20-F for FY2026 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001067491/000119312526270520/infy-20260331.htm",
+    "time": "2026-12-06T01:54:37+00:00",
+    "status": "ok",
+    "characters": 993575
+  },
+  {
+    "source": "q2",
+    "title": "Q2 FY27 financial statements, 30 Sep 2026 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749126000044/exv99w08.htm",
+    "time": "2026-12-06T01:54:50+00:00",
+    "status": "ok",
+    "characters": 152776
+  },
+  {
+    "source": "fy26",
+    "title": "FY26 consolidated financial statements (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w10.htm",
+    "time": "2026-12-06T01:54:53+00:00",
+    "status": "ok",
+    "characters": 432594
+  },
+  {
+    "source": "res",
+    "title": "FY26 results press release (23 Apr 2026)",
+    "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260423EN40867",
+    "time": "2026-12-06T01:54:59+00:00",
+    "status": "ok",
+    "characters": 22690
+  },
+  {
+    "source": "hc",
+    "title": "Outlook Business: Q4 FY26 results and headcount",
+    "url": "https://www.outlookbusiness.com/corporate/infosys-posts-28-qoq-jump-in-profit-to-8501-cr-in-q4-fy26",
+    "time": "2026-12-06T01:55:03+00:00",
+    "status": "ok",
+    "characters": 6620
+  },
+  {
+    "source": "vc",
+    "title": "Deccan Herald: Nitin Paranjpe named Vice-Chairman",
+    "url": "https://www.deccanherald.com/business/companies/infosys-names-nitin-paranjpe-as-non-executive-vice-chairman-3986960",
+    "time": "2026-12-06T01:55:07+00:00",
+    "status": "ok",
+    "characters": 3722
+  },
+  {
+    "source": "founders",
+    "title": "Infosys management profiles: founders",
+    "url": "https://infosys.com/about/management-profiles/founders.html",
+    "time": "2026-12-06T01:55:10+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "hist",
+    "title": "History of Infosys (Bajaj Finserv)",
+    "url": "https://www.bajajfinserv.in/history-of-infosys",
+    "time": "2026-12-06T01:55:13+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "anth",
+    "title": "Anthropic announcement (17 Feb 2026)",
+    "url": "https://anthropic.com/news/anthropic-infosys",
+    "time": "2026-12-06T01:55:16+00:00",
+    "status": "ok",
+    "characters": 4927
+  },
+  {
+    "source": "oai",
+    "title": "OpenAI collaboration release (22 Apr 2026)",
+    "url": "https://www.aap.com.au/aapreleases/cision20260422ae40827/",
+    "time": "2026-12-06T01:55:19+00:00",
+    "status": "ok",
+    "characters": 7143
+  },
+  {
+    "source": "q4ex",
+    "title": "Q4 FY26 earnings release exhibit (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001067491/000106749126000014/exv99w02.htm",
+    "time": "2026-12-06T01:55:23+00:00",
+    "status": "ok",
+    "characters": 22577
+  },
+  {
+    "source": "q1",
+    "title": "Q1 FY27 results exhibit (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001067491/000106749126000034/exv99w03.htm",
+    "time": "2026-12-06T01:55:26+00:00",
+    "status": "ok",
+    "characters": 15510
+  },
+  {
+    "source": "share",
+    "title": "Arthneeti: Infosys shareholding, Sep 2026",
+    "url": "https://www.arthneeti.com/stocks/infosys-ltd/shareholding",
+    "time": "2026-12-06T01:55:29+00:00",
+    "status": "ok",
+    "characters": 5497
+  },
+  {
+    "source": "bg_parekh",
+    "title": "Wikipedia: Salil Parekh",
+    "url": "https://en.wikipedia.org/wiki/Salil_Parekh",
+    "time": "2026-12-06T01:55:31+00:00",
+    "status": "ok",
+    "characters": 6046
+  },
+  {
+    "source": "bg_cfo",
+    "title": "GlobalData: Infosys executives",
+    "url": "https://www.globaldata.com/company-profile/infosys-limited-financial-services-group/executives/",
+    "time": "2026-12-06T01:55:34+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "bg_cto",
+    "title": "Forbes India: Rafee Tarafdar",
+    "url": "https://www.forbesindia.com/article/ai-special-2025/rafee-tarafdar-transforming-infosys-into-aifirst-company/96219/1",
+    "time": "2026-12-06T01:55:38+00:00",
+    "status": "ok",
+    "characters": 7056
+  },
+  {
+    "source": "bg_jurgens",
+    "title": "NSE filing: director appointment",
+    "url": "https://nsearchives.nseindia.com/corporate/INFY_18042026093806_SE_Filing18042026.pdf",
+    "time": "2026-12-06T01:55:41+00:00",
+    "status": "skipped: robots.txt unavailable or disallows"
+  },
+  {
+    "source": "bg_ceos",
+    "title": "Business2Community: Infosys history and CEOs",
+    "url": "https://business2community.com/statistics-pages/history-of-infosys",
+    "time": "2026-12-06T01:56:03+00:00",
+    "status": "failed: HTTPError"
+  },
+  {
+    "source": "bg_nav",
+    "title": "Infosys WEF profile: Rafee Tarafdar",
+    "url": "https://www.infosys.com/wef/2025/rafee-tarafdar.html",
+    "time": "2026-12-06T01:56:08+00:00",
+    "status": "failed: HTTPError"
+  }
+]
